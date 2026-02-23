@@ -1,0 +1,30 @@
+body {
+    background-color: #4a90e2;
+    font-family: monospace;
+    text-align: center;
+    padding: 40px;
+    color: white;
+}
+
+#grid, #grid1, #grid2 {
+    font-size: 22px;
+    line-height: 1.8;
+    margin: 20px auto;
+}
+
+input {
+    padding: 8px;
+    font-family: monospace;
+    font-size: 16px;
+}
+
+button {
+    padding: 8px 15px;
+    font-family: monospace;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+h1 {
+    letter-spacing: 3px;
+}
